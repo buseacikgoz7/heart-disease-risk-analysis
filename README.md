@@ -66,25 +66,18 @@ Assumption checks included normality tests and homogeneity of variance tests.
 
 ## Preview
 
-Selected visualizations highlighting the main findings and statistical analyses of the project.
-
 ### Descriptive Statistics
 
-![Descriptive Statistics](outputs/fig00_descriptive_stats.png)
+<img src="outputs/fig00_descriptive_stats.png" width="600">
 
-### Hypothesis Testing
+### Ejection Fraction by Mortality
 
-![Resting Blood Pressure](outputs/fig01_3_1_onesample_bp.png)
+<img src="outputs/fig02_3_2alt_twosample_ef.png" width="600">
 
-![Ejection Fraction](outputs/fig02_3_2alt_twosample_ef.png)
+### ANOVA: Maximum Heart Rate Across Chest Pain Categories
 
-### Regression Analysis
+<img src="outputs/fig07_3_6_anova_maxhr_chestpain.png" width="600">
 
-![Multiple Linear Regression](outputs/fig06_3_5b_MLR_risk_maxhr.png)
-
-### ANOVA
-
-![Maximum Heart Rate Across Chest Pain Categories](outputs/fig07_3_6_anova_maxhr_chestpain.png)
 
 
 ## Tools and Technologies
