@@ -62,9 +62,11 @@ Assumption checks included normality tests and homogeneity of variance tests.
 - **Regression analysis:** The multiple regression model using age, cholesterol, resting blood pressure, and ST depression explained approximately 24.4% of the variation in maximum heart rate.
 - **Chest pain categories:** One-way ANOVA indicated significant differences in mean maximum heart rate across chest pain categories. The asymptomatic group had the lowest mean maximum heart rate.
 
+
+
 ## Preview
 
-The following visualizations were generated as part of the statistical analysis.
+Selected visualizations highlighting the main findings and statistical analyses of the project.
 
 ### Descriptive Statistics
 
@@ -72,23 +74,18 @@ The following visualizations were generated as part of the statistical analysis.
 
 ### Hypothesis Testing
 
-![One-sample t-test: Resting Blood Pressure](outputs/fig01_3_1_onesample_bp.png)
+![Resting Blood Pressure](outputs/fig01_3_1_onesample_bp.png)
 
-![Two-sample t-test: Ejection Fraction](outputs/fig02_3_2alt_twosample_ef.png)
-
-![One-sample proportion test: Reduced Ejection Fraction](outputs/fig03_3_3alt_proportion_ef.png)
-
-![Two-sample proportion test: Anaemia and Mortality](outputs/fig04_3_4alt_proportion_anaemia.png)
+![Ejection Fraction](outputs/fig02_3_2alt_twosample_ef.png)
 
 ### Regression Analysis
-
-![Simple Linear Regression: Age and Maximum Heart Rate](outputs/fig05_3_5a_SLR_age_maxhr.png)
 
 ![Multiple Linear Regression](outputs/fig06_3_5b_MLR_risk_maxhr.png)
 
 ### ANOVA
 
-![ANOVA: Maximum Heart Rate Across Chest Pain Categories](outputs/fig07_3_6_anova_maxhr_chestpain.png)
+![Maximum Heart Rate Across Chest Pain Categories](outputs/fig07_3_6_anova_maxhr_chestpain.png)
+
 
 ## Tools and Technologies
 
